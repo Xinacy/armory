@@ -1,0 +1,9 @@
+services:
+  armory:
+    container_name: armory
+    build:
+      context: .
+    image: armory
+    restart: unless-stopped
+    ports:
+      - "8000:8000"

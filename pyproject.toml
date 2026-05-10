@@ -1,0 +1,15 @@
+[project]
+name = "armory"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "aiohttp>=3.13.5",
+    "fastapi>=0.136.1",
+    "numpy>=2.3.5",
+    "pydantic>=2.13.4",
+    "python-decouple>=3.8",
+    "tortoise-orm>=1.1.7",
+    "uvicorn>=0.46.0",
+]
